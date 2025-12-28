@@ -1,0 +1,5 @@
+protobuf==3.20.3
+mediapipe==0.10.13
+opencv-python
+numpy
+pyautogui
