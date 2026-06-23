@@ -2,7 +2,7 @@
 
 The **Explainable Gesture Control System** is a **real-time hand gesture-based interface** that allows users to interact with their computer using **intuitive hand gestures**. Leveraging **MediaPipe Hands**, **OpenCV**, and **PyAutoGUI**, the system recognizes gestures and executes corresponding actions such as media control, volume adjustment, scrolling, and taking desktop screenshots.  
 
-This project is **explainable**, meaning it provides on-screen feedback about which gesture was recognized and why, making it suitable for research demonstrations and applications like **IIT Hyderabad SURE 2026**.
+
 
 ---
 
